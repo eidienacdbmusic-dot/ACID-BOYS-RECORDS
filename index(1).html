@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADN ACDB WORLD RECORDS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <div class="logo">ACDB WORLD RECORDS</div>
+    <ul>
+      <li><a href="#artists">Artistas</a></li>
+      <li><a href="#releases">Releases</a></li>
+      <li><a href="#records">Récords</a></li>
+      <li><a href="#store">Tienda</a></li>
+      <li><a href="#gallery">Galería</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-content">
+    <h1 id="heroTitle">ADN ACDB WORLD RECORDS</h1>
+    <p id="heroSubtitle">
+      Movimiento independiente para impulsar artistas, cultura y legado.
+    </p>
+    <button onclick="openDashboard()">Panel ACDB</button>
+  </div>
+</header>
+
+<section id="story">
+  <h2>La Historia</h2>
+  <p id="storyText">
+    ACDB nace para apoyar artistas independientes y construir una identidad propia.
+  </p>
+</section>
+
+<section id="artists">
+  <h2>Roster</h2>
+  <div class="grid" id="artistsContainer"></div>
+</section>
+
+<section id="releases">
+  <h2>Últimos Lanzamientos</h2>
+  <div class="grid" id="releasesContainer"></div>
+</section>
+
+<section id="records">
+  <h2>Hall Of Records</h2>
+  <div class="stats">
+    <div class="stat"><h3>10M+</h3><p>Streams</p></div>
+    <div class="stat"><h3>100+</h3><p>Artistas apoyados</p></div>
+    <div class="stat"><h3>Global</h3><p>Movimiento</p></div>
+  </div>
+</section>
+
+<section id="store">
+  <h2>Tienda ACDB</h2>
+  <div class="grid" id="storeContainer"></div>
+
+  <div class="cart">
+    <h3>Carrito</h3>
+    <ul id="cartItems"></ul>
+    <p>Total: $<span id="cartTotal">0</span></p>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Galería</h2>
+  <div class="gallery">
+    <div class="placeholder">Imagen 1</div>
+    <div class="placeholder">Imagen 2</div>
+    <div class="placeholder">Imagen 3</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contacto</h2>
+  <p>booking@acdbworldrecords.com</p>
+</section>
+
+<div id="dashboard" class="dashboard hidden">
+  <h2>Dashboard ACDB</h2>
+
+  <input id="newTitle" placeholder="Nuevo título principal">
+  <button onclick="changeTitle()">Actualizar título</button>
+
+  <input id="newStory" placeholder="Historia ACDB">
+  <button onclick="changeStory()">Actualizar historia</button>
+
+  <input id="artistName" placeholder="Nombre artista">
+  <input id="artistGenre" placeholder="Género">
+  <button onclick="addArtist()">Agregar artista</button>
+
+  <input id="productName" placeholder="Producto">
+  <input id="productPrice" placeholder="Precio">
+  <button onclick="addProduct()">Agregar producto</button>
+
+  <button onclick="closeDashboard()">Cerrar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
